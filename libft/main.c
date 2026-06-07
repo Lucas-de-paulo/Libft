@@ -6,22 +6,15 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/06 18:57:55 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/07 18:00:51 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
+#include "libft.h"
+
 #include <stdio.h>
-#include <stddef.h>
-int ft_isalpha(int c);
-int ft_isdigit(int c);
-int ft_isalnum(int c);
-int ft_isascii(int c);
-int ft_isprint(int c);
-int ft_strlen(char* s);
-int ft_toupper(int c);
-int ft_tolower(int c);
-char	*strchr(const char *s, int c);
-void	*ft_memset(void *dest, int c, int count);
+#include <string.h>
+#include <stdlib.h>
 
 int main(void)
 {
@@ -74,16 +67,26 @@ int main(void)
     }
 	printf("\n");
 
-	printf("%s",strchr("Teste",'s'));
+	printf("%s",ft_strchr("Teste",'s'));
 
 	printf("\n");
 	
 	char str_memset[50] = "GeeksForGeeks is for programming geeks.";
     printf("\nBefore memset(): %s\n", str_memset);
-
     // Fill 8 characters starting from str[13] with '.'
     ft_memset(str_memset + 13, '.', 8*sizeof(char));
-
     printf("After memset():  %s", str_memset);
+
+	char	str_bzero[] = "Isso e um teste";
+	printf("\n%s",str_bzero);
+	ft_bzero(str_bzero, 2);
+	printf("\nDepois:%s",str_bzero);
+
+	char	str_memcpy[] = "outro teste";
+	char	str_dest[10];
+	ft_memcpy(str_dest, str_memcpy, 5);
+	printf("\nmemcpy: %s",str_dest);
+
     return (0);
 }
+

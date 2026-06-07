@@ -6,11 +6,13 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/06 16:37:25 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/06 17:06:48 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/07 13:46:00 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-char	*strchr(const char *s, int c)
+#include "libft.h"
+
+char	*ft_strchr(const char *s, int c)
 {
 	while (*s)
 	{
@@ -20,5 +22,5 @@ char	*strchr(const char *s, int c)
 		}
 		s++;
 	}
-	return (0);
+	return (NULL);
 }
