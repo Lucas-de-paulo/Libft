@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   main_a.c                                           :+:      :+:    :+:   */
+/*   main.c                                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/08 22:29:47 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/10 21:59:55 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -85,7 +85,21 @@ int main(void)
 	char	str_memcpy[] = "outro teste";
 	char	str_dest[10];
 	ft_memcpy(str_dest, str_memcpy, 5);
-	printf("\nmemcpy: %s",str_dest);
+	printf("\nmemcpy: %s\n",str_dest);
+
+	char str1_memmove[100] = "Learningisfun";
+    char str2_memmove[100] = "Learningisfun";
+
+    printf("Original string (str1) : %s\n", str1_memmove);
+    printf("Original string (str2) : %s\n", str2_memmove);
+
+    // Using memcpy on first copy
+    ft_memcpy(str1_memmove + 8, str1_memmove, 10);
+    printf("memcpy overlap  : %s\n", str1_memmove);
+
+    // Using memmove on second independent copy
+    ft_memmove(str2_memmove + 8, str2_memmove, 10);
+    printf("memmove overlap : %s\n", str2_memmove);
 
     return (0);
 }

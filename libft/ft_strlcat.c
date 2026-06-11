@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/08 22:10:46 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/08 22:28:18 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/10 22:23:35 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,10 +14,10 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t dsize)
 {
-	size_t i;
+	size_t	i;
 
 	i = 0;
-	while(*dst)
+	while (*dst)
 	{
 		i++;
 		dst++;
