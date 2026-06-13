@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/13 17:25:09 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/13 19:07:41 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -113,7 +113,10 @@ n of the byte,
 	//printf("%s",ft_strrchr("Isso e um teste",'s'));
 	//printf("%d",ft_strncmp("test\200","test\0",6));
 
-	printf("%s",(char *)ft_memchr("Isso e um teste",'t',12));
+	//printf("%s",(char *)ft_memchr("Isso e um teste",'t',12));
+	//printf("%s",ft_strnstr("mentalmente","",12));
+	
+	printf("%d",ft_atoi("-1234"));
 	return (0);
 }
 
