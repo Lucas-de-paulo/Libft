@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/07 16:33:47 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/10 22:30:57 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/13 11:46:59 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,7 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t dsize)
 	size = 0;
 	while (*src)
 	{
-		if (size < dstsize - 1)
+		if (dsize != 0 && size < dsize - 1)
 		{
 			*dest = *src;
 			dest++;
@@ -27,6 +27,7 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t dsize)
 		src++;
 		size++;
 	}
-	*dest = '\0';
+	if (dsize != 0)
+		*dest = '\0';
 	return (size);
 }

@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/10 21:59:55 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/13 11:21:46 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,14 +15,15 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
+#include <unistd.h>
 
 int main(void)
 {
-    int n = 0;
+    /*int n = 0;
 
     while (n <= 127)
     {
-        /*if (ft_isalpha(n))
+        if (ft_isalpha(n))
         {
 		printf("ft_isalpha: %c\n",n);
         }
@@ -41,11 +42,11 @@ int main(void)
 	if (ft_isprint(n))
 	{
 		printf("ft_isprint: %c\n",n);
-	}*/
+	}
         n++;
-    }
+    }*/
 
-    //printf("%d",ft_strlen("Teste"));
+    /*printf("%d",ft_strlen("Teste"));
 
     char *str = "1 Apenas Um Teste @";
 
@@ -99,8 +100,12 @@ int main(void)
 
     // Using memmove on second independent copy
     ft_memmove(str2_memmove + 8, str2_memmove, 10);
-    printf("memmove overlap : %s\n", str2_memmove);
+    printf("memmove overlap : %s\n", str2_memmove);*/
 
+	char dest[15] = "rrrrrr";
+
+	printf("%ld",ft_strlcpy(dest, "lorem ipsum dolor sit amet", 0));
+	write(1,dest,15);
     return (0);
 }
 
