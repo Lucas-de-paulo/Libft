@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/08 22:10:46 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/13 12:55:14 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/13 14:12:29 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,26 +14,29 @@
 
 size_t	ft_strlcat(char *dst, const char *src, size_t dsize)
 {
-	size_t	i;
+	size_t	s_dst;
+	size_t	s_src;
 
-	i = 0;
+	s_dst = 0;
+	s_src = 0;
 	while (*dst)
 	{
-		i++;
+		s_dst++;
 		dst++;
 	}
-	if (i >= dsize)
-		return (i + (dsize + 1));
 	while (*src)
 	{
-		if (i < (dsize - 1))
+		if ((s_dst + s_src) < (dsize - 1) && dsize != 0)
 		{
 			*dst = *src;
 			dst++;
 		}
+		s_src++;
 		src++;
-		i++;
 	}
-	*dst = '\0';
-	return (i);
+	if (dsize <= s_dst)
+		return (s_src + dsize);
+	if (dsize != 0)
+		*dst = '\0';
+	return (s_dst + s_src);
 }
