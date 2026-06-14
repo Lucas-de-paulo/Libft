@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/14 13:53:39 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/14 16:04:22 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -121,10 +121,13 @@ n of the byte,
 	//int *ptr_calloc = ft_calloc(5, 0);
 	//printf("%d",*ptr_calloc);
 	
-	char *str_strdup = "isso e um teste";
-	char *r_strdup;
-	r_strdup = ft_strdup(str_strdup);
-	printf("%s", r_strdup);
+	//char *str_strdup = "isso e um teste";
+	//char *r_strdup;
+	//r_strdup = ft_strdup(str_strdup);
+	//printf("%s", r_strdup);
+	
+	char *ptr_substr = ft_substr("teste", 10, 1);
+	printf("%s",ptr_substr);
 	return (0);
 }
 
