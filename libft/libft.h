@@ -1,7 +1,6 @@
 #ifndef LIBFT_H
 #define LIBFT_H
 
-#include <stdio.h>
 #include <stddef.h>
 #include <stdlib.h>
 
@@ -28,5 +27,6 @@ char	*ft_strnstr(const char *big, const char *little, size_t len);
 int		ft_atoi(const char *nptr);
 void	*ft_calloc(size_t nmemb, size_t size);
 char	*ft_strdup(const char *s);
+char	*ft_substr(char const *s, unsigned int start, size_t len);
 
 #endif
