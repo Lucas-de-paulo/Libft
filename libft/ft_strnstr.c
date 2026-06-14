@@ -6,7 +6,7 @@
 /*   By: lde-paul <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/13 17:41:16 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/13 18:49:31 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/14 11:16:16 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	size_t	j;
 
 	i = 0;
-	if (*little == '\0')
+	if (!*little)
 		return ((char *)big);
 	while (big[i] && i < len)
 	{

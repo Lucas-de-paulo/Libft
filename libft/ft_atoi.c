@@ -6,7 +6,7 @@
 /*   By: lde-paul <marvin@42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/13 18:50:31 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/13 19:35:35 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/14 13:17:08 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,11 @@
 
 int	ft_atoi(const char *nptr)
 {
-	int long r;
-	int signal;
+	int long	r;
+	int			signal;
 
 	r = 0;
 	signal = 1;
-	
 	while ((*nptr >= 9 && *nptr <= 13) || *nptr == ' ')
 	{
 		nptr++;
