@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/18 13:25:40 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/18 22:13:22 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -132,8 +132,10 @@ n of the byte,
 	//char	*ptr_strjoin = ft_strjoin("Ola"," Mundo");
 	//printf("%s", ptr_strjoin);
 	
-	char	*ptr_strtrim = ft_strtrim("lorem ipsum dolor sit amet","te");
-	printf("%s", ptr_strtrim);
+	//char	*ptr_strtrim = ft_strtrim("lorem ipsum dolor sit amet","te");
+	//printf("%s", ptr_strtrim);
+	
+	printf("%s",ft_itoa(-1234));
 	return (0);
 }
 

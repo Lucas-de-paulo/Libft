@@ -6,13 +6,13 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 18:17:18 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/18 18:48:22 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/18 22:02:28 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	**ft_split(char const *s, char c)
+/*char	**ft_split(char const *s, char c)
 {
 	size_t i_word;
 
@@ -28,4 +28,5 @@ char	**ft_split(char const *s, char c)
 			i++;
 		}
 	}
-}
+	return (NULL);
+}*/
