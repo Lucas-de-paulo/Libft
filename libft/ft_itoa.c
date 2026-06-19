@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 21:10:50 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/18 22:42:40 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/18 22:51:02 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,10 +35,9 @@ char	*ft_itoa(int n)
 	nb = n;
 	neg = 0;
 	if (nb < 0)
-	{
-		nb = -nb;
 		neg = 1;
-	}
+	if (neg)
+		nb = nb * -1;
 	i_size = count(nb) + neg;
 	ptr = malloc((sizeof(char) * i_size) + 1);
 	if (!ptr)
