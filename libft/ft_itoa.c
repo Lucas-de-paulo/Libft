@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 21:10:50 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/18 22:51:02 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/19 13:17:13 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,31 +25,37 @@ int	count(long nb)
 	return (size);
 }
 
-char	*ft_itoa(int n)
+void	fill_ptr(long nb, char *ptr, int i_size, int is_neg)
 {
-	int		i_size;
-	char	*ptr;
-	long	nb;
-	int		neg;
-
-	nb = n;
-	neg = 0;
-	if (nb < 0)
-		neg = 1;
-	if (neg)
-		nb = nb * -1;
-	i_size = count(nb) + neg;
-	ptr = malloc((sizeof(char) * i_size) + 1);
-	if (!ptr)
-		return (NULL);
-	if (neg)
+	if (is_neg)
 		ptr[0] = '-';
 	ptr[i_size] = '\0';
-	while (i_size > neg)
+	while (i_size > is_neg)
 	{
 		ptr[i_size - 1] = (nb % 10) + '0';
 		nb = nb / 10;
 		i_size--;
 	}
+}
+
+char	*ft_itoa(int n)
+{
+	int		i_size;
+	char	*ptr;
+	long	nb;
+	int		is_neg;
+
+	nb = n;
+	is_neg = 0;
+	if (nb < 0)
+	{
+		is_neg = 1;
+		nb = -nb;
+	}
+	i_size = count(nb) + is_neg;
+	ptr = malloc((sizeof(char) * i_size) + 1);
+	if (!ptr)
+		return (NULL);
+	fill_ptr(nb, ptr, i_size, is_neg);
 	return (ptr);
 }
