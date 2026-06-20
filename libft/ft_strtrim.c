@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/17 21:37:52 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/18 13:42:18 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/20 16:37:22 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,8 @@ char	*ft_strtrim(char const *s1, char const *set)
 
 	i_start = 0;
 	i_end = 0;
+	if (!*s1)
+		return (ft_strdup(""));
 	while (ft_strchr(set, s1[i_start]))
 		i_start++;
 	while (ft_strchr(set, s1[ft_strlen(s1) - i_end - 1]))

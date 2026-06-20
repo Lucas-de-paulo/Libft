@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/19 13:43:28 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/20 16:56:45 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -102,13 +102,13 @@ n of the byte,
     ft_memmove(str2_memmove + 8, str2_memmove, 10);
     printf("memmove overlap : %s\n", str2_memmove);*/
 
-	//char dest[15] = "rrrrrr\0\0\0\0a\n of the byte,0\0\0\0";
+	char dest[15] = "rrrrrr\0\0\0\0\0\0\0\0";
 
 	//printf("%ld",ft_strlcpy(dest, "lorem ipsum dolor sit amet", 0));
 	//write(1,dest,15);
 	
-	//printf("%ld",ft_strlcat(dest, "lorem ipsum dolor sit amet", 1));
-	//write(1,dest,15);
+	printf("%ld\n",ft_strlcat(dest, "lorem", 15));
+	write(1,dest,15);
     
 	//printf("%s",ft_strrchr("Isso e um teste",'s'));
 	//printf("%d",ft_strncmp("test\200","test\0",6));

@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:06 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/13 15:38:45 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/20 16:19:05 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 size_t	ft_strlen(const char *s)
 {
-	int	l;
+	size_t	l;
 
 	l = 0;
 	while (*s)
