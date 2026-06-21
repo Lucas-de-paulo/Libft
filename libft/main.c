@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/20 16:56:45 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/21 20:04:44 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -102,13 +102,13 @@ n of the byte,
     ft_memmove(str2_memmove + 8, str2_memmove, 10);
     printf("memmove overlap : %s\n", str2_memmove);*/
 
-	char dest[15] = "rrrrrr\0\0\0\0\0\0\0\0";
+	//char dest[15] = "rrrrrr\0\0\0\0\0\0\0\0";
 
 	//printf("%ld",ft_strlcpy(dest, "lorem ipsum dolor sit amet", 0));
 	//write(1,dest,15);
 	
-	printf("%ld\n",ft_strlcat(dest, "lorem", 15));
-	write(1,dest,15);
+	//printf("%ld\n",ft_strlcat(dest, "lorem", 15));
+	//write(1,dest,15);
     
 	//printf("%s",ft_strrchr("Isso e um teste",'s'));
 	//printf("%d",ft_strncmp("test\200","test\0",6));
@@ -138,6 +138,24 @@ n of the byte,
 	//printf("%s",ft_itoa(-1234));
 	
 	//printf("%s",ft_strmapi("isso e um teste", ft_tolower);
+	
+	//char *ptr_a = "lorem ipsum dolor sit amet";
+	//printf("%ld",write(1,ptr_a,ft_strlen(ptr_a)));
+	
+	//printf("%ld",write(1, "-2147483648", 11));
+	
+	int c_lst = 10;
+	int c_lst1 = 20;
+	t_list *begging;
+	t_list *l1;
+	t_list *l2;
+
+	l1 = ft_lstnew(&c_lst);
+	l2 = ft_lstnew(&c_lst1);
+	ft_lstadd_front(&begging,l1);
+	ft_lstadd_front(&begging,l2);
+
+	printf("%d", ft_lstsize(begging));
 	return (0);
 }
 
