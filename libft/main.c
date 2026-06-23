@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/21 20:04:44 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/21 20:48:29 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -156,6 +156,12 @@ n of the byte,
 	ft_lstadd_front(&begging,l2);
 
 	printf("%d", ft_lstsize(begging));
+
+	t_list *l3;
+	l3 = ft_lstnew(&c_lst1);
+	t_list *nullo = NULL;
+
+	ft_lstadd_back(&nullo, l3);
 	return (0);
 }
 
