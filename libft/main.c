@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/03 01:20:48 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/21 20:48:29 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/24 22:23:07 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -144,24 +144,41 @@ n of the byte,
 	
 	//printf("%ld",write(1, "-2147483648", 11));
 	
-	int c_lst = 10;
-	int c_lst1 = 20;
-	t_list *begging;
-	t_list *l1;
-	t_list *l2;
+	//int c_lst = 10;
+	//int c_lst1 = 20;
+	//t_list *begging;
+	//t_list *l1;
+	//t_list *l2;
 
-	l1 = ft_lstnew(&c_lst);
-	l2 = ft_lstnew(&c_lst1);
-	ft_lstadd_front(&begging,l1);
-	ft_lstadd_front(&begging,l2);
+	//l1 = ft_lstnew(&c_lst);
+	//l2 = ft_lstnew(&c_lst1);
+	//ft_lstadd_front(&begging,l1);
+	//ft_lstadd_front(&begging,l2);
 
-	printf("%d", ft_lstsize(begging));
+	//printf("%d", ft_lstsize(begging));
 
-	t_list *l3;
-	l3 = ft_lstnew(&c_lst1);
-	t_list *nullo = NULL;
+	//t_list *l3;
+	//l3 = ft_lstnew(&c_lst1);
+	//t_list *nullo = NULL;
 
-	ft_lstadd_back(&nullo, l3);
+	//ft_lstadd_back(&nullo, l3);
+	
+	char	**result;
+	int		i;
+
+	result = ft_split("Isso e um teste ", ' ');
+	if (!result)
+		return (1);
+
+	i = 0;
+	while (result[i])
+	{
+		printf("[%d] -> \"%s\"\n", i, result[i]);
+		free(result[i]);
+		i++;
+	}
+	free(result);
+
 	return (0);
 }
 
