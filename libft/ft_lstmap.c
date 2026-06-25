@@ -6,13 +6,13 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/22 21:58:46 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/23 21:26:10 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/24 22:34:47 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-t_list	*ft_lstmap(t_list *lst, void *(*f)(void *),void (*del)(void *))
+t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 {
 	t_list	*ptr;
 	t_list	*ptr_new;
