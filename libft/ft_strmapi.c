@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/19 13:19:02 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/19 13:39:04 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/25 22:11:22 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,6 +23,8 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 		return (NULL);
 	size = ft_strlen(s);
 	ptr = malloc(sizeof(char) * (size + 1));
+	if (!ptr)
+		return (NULL);
 	ft_strlcpy(ptr, s, (size + 1));
 	while (ptr[i])
 	{

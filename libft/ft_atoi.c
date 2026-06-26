@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: lde-paul <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/13 18:50:31 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/14 13:17:08 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/25 22:52:57 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,13 @@
 
 int	ft_atoi(const char *nptr)
 {
-	int long	r;
+	int long	n;
 	int			signal;
 
-	r = 0;
+	n = 0;
 	signal = 1;
 	while ((*nptr >= 9 && *nptr <= 13) || *nptr == ' ')
-	{
 		nptr++;
-	}
 	if (*nptr == '-' || *nptr == '+')
 	{
 		if (*nptr == '-')
@@ -31,8 +29,8 @@ int	ft_atoi(const char *nptr)
 	}
 	while (*nptr >= '0' && *nptr <= '9')
 	{
-		r = (r * 10) + (*nptr - '0');
+		n = (n * 10) + (*nptr - '0');
 		nptr++;
 	}
-	return (r * signal);
+	return ((int) n * signal);
 }

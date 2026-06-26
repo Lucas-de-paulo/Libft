@@ -6,13 +6,13 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 18:17:18 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/24 22:32:54 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/25 22:33:38 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t	count_word(char const *s, char c)
+static size_t	count_word(char const *s, char c)
 {
 	size_t	count;
 	size_t	i;
@@ -28,7 +28,7 @@ size_t	count_word(char const *s, char c)
 	return (count);
 }
 
-size_t	len_word(char const *s, char c)
+static size_t	len_word(char const *s, char c)
 {
 	size_t	i;
 
@@ -38,14 +38,14 @@ size_t	len_word(char const *s, char c)
 	return (i);
 }
 
-void	free_split(char **ptr, int i)
+static void	free_split(char **ptr, int i)
 {
 	while (i > 0)
 		free(ptr[--i]);
 	free(ptr);
 }
 
-int	fill_split(char **ptr, char const *s, char c)
+static int	fill_split(char **ptr, char const *s, char c)
 {
 	size_t	i;
 	size_t	pos;

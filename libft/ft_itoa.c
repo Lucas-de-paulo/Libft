@@ -6,13 +6,13 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/18 21:10:50 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/19 13:17:13 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/25 22:34:06 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	count(long nb)
+static int	count(long nb)
 {
 	size_t	size;
 
@@ -25,7 +25,7 @@ int	count(long nb)
 	return (size);
 }
 
-void	fill_ptr(long nb, char *ptr, int i_size, int is_neg)
+static void	fill_ptr(long nb, char *ptr, int i_size, int is_neg)
 {
 	if (is_neg)
 		ptr[0] = '-';
