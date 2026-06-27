@@ -6,7 +6,7 @@
 /*   By: lde-paul <lde-paul@student.42sp.org.br>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/06 16:37:25 by lde-paul          #+#    #+#             */
-/*   Updated: 2026/06/13 14:19:50 by lde-paul         ###   ########.fr       */
+/*   Updated: 2026/06/26 21:42:17 by lde-paul         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ char	*ft_strchr(const char *s, int c)
 {
 	while (*s)
 	{
-		if (*s == c)
+		if ((unsigned char)*s == (unsigned char)c)
 		{
 			return ((char *)s);
 		}
